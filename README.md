@@ -1,4 +1,10 @@
-# TP 25 : Conteneurisation des Microservices avec Docker + Découverte de services via Consul
+# Conteneurisation des Microservices avec Docker + Découverte de services via Consul
+
+**images :**
+<img width="956" height="470" alt="image" src="https://github.com/user-attachments/assets/c74faa1b-6393-4c1e-a5ad-d2aa2a4e9e0a" />
+<img width="959" height="345" alt="image" src="https://github.com/user-attachments/assets/2d575d62-9635-44af-803f-8151f7c24419" />
+<img width="958" height="250" alt="image" src="https://github.com/user-attachments/assets/f813bec5-e77f-49a0-a43e-3fe5395a9ce3" />
+
 
 **Cours :** Architecture Microservices : Conception, Déploiement et Orchestration
 
